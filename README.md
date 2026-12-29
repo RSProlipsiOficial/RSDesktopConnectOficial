@@ -1,3 +1,5 @@
+<img src="rs-192.png" alt="RS Desktop Connect" width="144" />
+
 <div align="center">
 
 # RS DESKTOP CONNECT
