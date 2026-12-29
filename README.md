@@ -1,4 +1,6 @@
-<img src="rs-192.png" alt="RS Desktop Connect" width="144" />
+<p align="center">
+  <img src="rs-192.png" alt="RS Desktop Connect" width="144" />
+</p>
 
 <div align="center">
 
